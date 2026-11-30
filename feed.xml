@@ -5,7 +5,7 @@
     <link>https://oslodiabetes.no</link>
     <description>Recent publications from researchers at Oslo Diabetes Research Centre.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:50:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:17:19 +0000</lastBuildDate>
     <item>
       <title>A cross-sectional analysis of objectively recorded moderate-to-vigorous physical activity levels in a multi-ethnic sample of middle-aged women in Norway (2019–2022): exploring the role of one-versus three-dimensional accelerometer data and criteria for number of valid days</title>
       <link>https://doi.org/10.1186/s13690-026-02145-1</link>
@@ -128,7 +128,7 @@ Introduction Young women with type 1 diabetes are at increased risk of eating di
     <item>
       <title>Parents’ experiences and perceived needs in follow-up of young children with type 1 diabetes: a qualitative study</title>
       <link>https://doi.org/10.1159/hrp/adaag020.267</link>
-      <description>H S Borkamo, N Handelsby, R S Gamlestøl, Line Wisting, Torild Skrivarhaug, Anne Haugstvedt - Hormone Research in Paediatrics (2026-11-04)
+      <description>H S Borkamo, Nina Handelsby, R S Gamlestøl, Line Wisting, Torild Skrivarhaug, Anne Haugstvedt - Hormone Research in Paediatrics (2026-11-04)
 Introduction Managing type 1 diabetes (T1D) in young children (&lt;8 years) is recognized as a demanding and complex task for parents. Continuous glucose monitoring (CGM) and automated insulin delivery (AID) systems have transformed clinical …</description>
       <guid>https://openalex.org/W7225276074</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
@@ -140,6 +140,13 @@ Introduction Managing type 1 diabetes (T1D) in young children (&lt;8 years) is r
 Anabolic-androgenic steroid (AAS) use has been associated with adverse psychological outcomes, yet little is known about how psychological functioning varies across on- and off-cycle phases within individuals. Adult male AAS users ( n = …</description>
       <guid>https://openalex.org/W7225155464</guid>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Insights from a structured intensive exercise intervention among women with previous gestational diabetes in Norway: a qualitative study embedded in a clinical trial (DIASA-EX)</title>
+      <link>https://doi.org/10.1016/s2213-8587(26)00583-8</link>
+      <description>Pushpanjali Shakya, Jesini Selvarasa Anurathan, Tine‐Lise Kalleklev, Elisabeth Qvigstad, Archana Sharma, Sindre Lee Ødegård, Kåre I. Birkeland - The Lancet Diabetes &amp; Endocrinology (2026-11-01)</description>
+      <guid>https://openalex.org/W7240945130</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Altered glucagon and GIP responses in South Asian versus Nordic women after gestational diabetes mellitus</title>
@@ -233,14 +240,6 @@ Purpose: Assessment of cortisol secretion in patients with adrenal incidentaloma
       <description>Per‐Ola Carlsson, Hu X, Hanne Scholz, Sofie Ingvast, Torbjörn Lundgren, Scholz T, Eriksson O, Per Liss et al. - Yearbook of pediatric endocrinology (2026-09-03)</description>
       <guid>https://openalex.org/W7211882691</guid>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>TSHR Gly413Ser in familial nonautoimmune hyperthyroidism: a case report</title>
-      <link>https://doi.org/10.1515/jpem-2025-0617</link>
-      <description>Oskar Kelp, Jostein A. Førsvoll, Franziska Bischof, Claudia Stäubert, Torsten Schöneberg, Hanne Gro Olsen, Asgeir Lande, Siri Carlsen et al. - Journal of Pediatric Endocrinology and Metabolism (2026-08-31)
-OBJECTIVES: Familial nonautoimmune hyperthyroidism (FNAH) is a rare disorder caused by activating germline variants in the thyroid-stimulating hormone receptor gene (TSHR) and can mimic antibody-negative Graves' disease. We report a family …</description>
-      <guid>https://openalex.org/W7204647805</guid>
-      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
