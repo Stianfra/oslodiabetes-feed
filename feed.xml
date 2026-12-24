@@ -5,7 +5,23 @@
     <link>https://oslodiabetes.no</link>
     <description>Recent publications from researchers at Oslo Diabetes Research Centre.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:53:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:58:49 +0000</lastBuildDate>
+    <item>
+      <title>SGLT2 inhibitor use and risk of phimosis in men with type 2 diabetes: A Norwegian cohort study</title>
+      <link>https://doi.org/10.1111/joim.70186</link>
+      <description>Christine Ljungberg, Peter Bjødstrup Jensen, Øystein Karlstad, Hanne Løvdal Gulseth, Kari Furu, Reimar Wernich Thomsen, Anton Pottegård - Journal of Internal Medicine (2026-12-23)
+BACKGROUND: Sodium-glucose cotransporter 2 inhibitors (SGLT2i) are associated with an increased risk of genital infections, but their association with phimosis remains uncertain. OBJECTIVES: To investigate the association between SGLT2i …</description>
+      <guid>https://openalex.org/W7254146552</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Genetic Susceptibility to Early‐Life Common Colds and Its Link to Childhood Asthma</title>
+      <link>https://doi.org/10.1111/all.70595</link>
+      <description>Luo Yang, Casper‐Emil Tingskov Pedersen, Kasper Fischer‐Rasmussen, Nicklas Brustad, Jonathan Thorsen, Signe Kjeldgaard Jensen, Tamo Sultan, Liang Chen et al. - Allergy (2026-12-23)
+BACKGROUND: Viral respiratory infections in early life are prevalent and implicated in the pathogenesis of chronic airway diseases, including asthma. However, the genetic determinants of common cold susceptibility in early childhood remain …</description>
+      <guid>https://openalex.org/W7254187942</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Tumor necrosis factor superfamily cytokine TWEAK in early pregnancy is inversely associated with type 1 diabetes risk in offspring: Results from four prospective mother-child cohorts</title>
       <link>https://doi.org/10.1016/j.jaut.2026.103666</link>
@@ -226,21 +242,6 @@ The threshold for vitamin D deficiency is mainly based on osteomalacia preventio
 BACKGROUND: Extracellular particles (EPs), including extracellular vesicles, are emerging mediators of inter-organ communication with growing relevance to cardiometabolic health. Whereas acute exercise mobilizes EV-associated proteins into …</description>
       <guid>https://openalex.org/W7213754340</guid>
       <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kristian Folkvord Hanssen</title>
-      <link>https://doi.org/10.4045/tidsskr.26.0599</link>
-      <description>Kåre I. Birkeland, Tore Julsrud Berg, Erik Schrumpf, Knut Dahl‐Jørgensen - Tidsskrift for Den norske legeforening (2026-09-16)</description>
-      <guid>https://openalex.org/W7213232333</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Unravelling the genetic basis of stuttering: GWAS meta-analysis highlights link with rare speech disorders</title>
-      <link>https://doi.org/10.64898/2026.09.15.26363183</link>
-      <description>Victoria E. Jackson, Jenna J. Shin, Sarah E Horton, Jessica O. Boyce, Else Eising, Olivia van Reyk, Richard Parker, Daisy G.Y. Thompson-Lake et al. - medRxiv (2026-09-16)
-Developmental stuttering affects up to 11% of children, with around one-fifth developing a persistent stutter. Twin and family studies indicate a strong genetic contribution and comorbidity with other heritable traits, but the common …</description>
-      <guid>https://openalex.org/W7213457047</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
