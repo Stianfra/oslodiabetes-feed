@@ -5,7 +5,7 @@
     <link>https://oslodiabetes.no</link>
     <description>Recent publications from researchers at Oslo Diabetes Research Centre.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:50:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:19:26 +0000</lastBuildDate>
     <item>
       <title>SGLT2 inhibitor use and risk of phimosis in men with type 2 diabetes: A Norwegian cohort study</title>
       <link>https://doi.org/10.1111/joim.70186</link>
@@ -188,6 +188,14 @@ Anabolic-androgenic steroid (AAS) use has been associated with adverse psycholog
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Daycare attendance, breastfeeding, and risk of asthma in the prospective MoBa and DIPP birth cohorts</title>
+      <link>https://doi.org/10.1111/pai.70520</link>
+      <description>Susanna Tall, Aino K. Rantala, Hanna‐Mari Takkinen, Tuuli E. Korhonen, Minna Kaila, Ketil Størdal, German Tapia, Heikki Hyöty et al. - Pediatric Allergy and Immunology (2026-10-22)
+BACKGROUND: Daycare attendance and breastfeeding have been associated with asthma risk. However, it remains unclear whether the association between breastfeeding and asthma risk depends on daycare attendance. We investigated whether …</description>
+      <guid>https://openalex.org/W7223321399</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Altered glucagon and GIP responses in South Asian versus Nordic women after gestational diabetes mellitus</title>
       <link>https://doi.org/10.1007/s00125-026-06898-w</link>
       <description>Archana Sharma, Sindre Lee-Ødegård, Jens Juul Holst, Bolette Hartmann, A. Anita S. Kvist, Elisabeth Qvigstad, Stina Therese Sollid, Ingrid Nermoen et al. - Diabetologia (2026-10-16)
@@ -210,14 +218,6 @@ AIMS: Anabolic-androgenic steroid (AAS) use is prevalent among men engaged in st
 Background Proteoglycans and glycosaminoglycans (GAGs) are essential for embryonic development and adult tissue homeostasis. Proteoglycan core proteins largely determine proteoglycan localization, whereas enzymes involved in GAG …</description>
       <guid>https://openalex.org/W7220913350</guid>
       <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Daycare attendance, breastfeeding, and risk of asthma in the prospective MoBa and DIPP birth cohorts</title>
-      <link>https://doi.org/10.1111/pai.70520</link>
-      <description>Susanna Tall, Aino K. Rantala, Hanna‐Mari Takkinen, Tuuli E. Korhonen, Minna Kaila, Ketil Størdal, German Tapia, Heikki Hyöty et al. - Pediatric Allergy and Immunology (2026-10-01)
-BACKGROUND: Daycare attendance and breastfeeding have been associated with asthma risk. However, it remains unclear whether the association between breastfeeding and asthma risk depends on daycare attendance. We investigated whether …</description>
-      <guid>https://openalex.org/W7223321399</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Hand and shoulder diagnoses are associated with substantial bodily pain compared to vascular complications and long-term glycaemic control in people with long-term type 1 diabetes.</title>
