@@ -5,7 +5,15 @@
     <link>https://oslodiabetes.no</link>
     <description>Recent publications from researchers at Oslo Diabetes Research Centre.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:21:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:45:50 +0000</lastBuildDate>
+    <item>
+      <title>Genome-wide scan for transmission ratio distortion in trios from the Norwegian MoBa cohort rules out moderate distortion at common variants</title>
+      <link>https://doi.org/10.1186/s13059-026-04333-2</link>
+      <description>Shannon D’Urso, Elizabeth Claire Corfield, Laurie John Hannigan, Ole A. Andreassen, Astanand Jugessur, Kasper Munch, George Davey Smith, Gibran Hemani et al. - Genome biology (2026-12-30)
+Transmission ratio distortion has been demonstrated in model organisms but is understudied in humans. We conduct single- and multi-locus transmission disequilibrium tests to detect transmission ratio distortion in up to 43,829 …</description>
+      <guid>https://openalex.org/W7225309578</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>SGLT2 inhibitor use and risk of phimosis in men with type 2 diabetes: A Norwegian cohort study</title>
       <link>https://doi.org/10.1111/joim.70186</link>
@@ -139,14 +147,6 @@ Inflammation contributes to the destabilization of atherosclerotic plaques and i
 STUDY OBJECTIVES: Narcolepsy type 1 (NT1) is characterized by excessive daytime sleepiness and cataplexy. Previous studies have implicated the amygdala, thalamus, brainstem and hippocampus in the pathophysiology of NT1. We here aimed to …</description>
       <guid>https://openalex.org/W7133201690</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Genome-wide scan for transmission ratio distortion in trios from the Norwegian MoBa cohort rules out moderate distortion at common variants</title>
-      <link>https://doi.org/10.1186/s13059-026-04333-2</link>
-      <description>Shannon D’Urso, Elizabeth Claire Corfield, Laurie John Hannigan, Ole A. Andreassen, Astanand Jugessur, Kasper Munch, George Davey Smith, Gibran Hemani et al. - Genome biology (2026-11-05)
-Transmission ratio distortion has been demonstrated in model organisms but is understudied in humans. We conduct single- and multi-locus transmission disequilibrium tests to detect transmission ratio distortion in up to 43,829 …</description>
-      <guid>https://openalex.org/W7225309578</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Glycemic outcomes and automated insulin delivery in over 140 000 children with type 1 diabetes: a 5-year longitudinal follow-up from paediatric diabetes registries</title>
